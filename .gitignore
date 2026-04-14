@@ -1,6 +1,11 @@
+
+env/
+venv/
 .env
 __pycache__/
 *.pyc
-node_modules/
-dist/
-.DS_Store
+*.bin
+*.pt
+*.pth
+.cache/
+
